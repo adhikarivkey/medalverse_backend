@@ -1,0 +1,9 @@
+{
+  "name": "@medalverse/backend",
+  "private": true,
+  "scripts": {
+    "build": "go build -o bin/server .",
+    "dev": "go run .",
+    "start": "go run ."
+  }
+}
